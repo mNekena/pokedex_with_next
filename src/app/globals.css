@@ -45,7 +45,7 @@ body {
 }
 
 .card:hover {
-  border: 2px solid red;
+  border: 1px solid red;
 }
 
 .number {
@@ -61,4 +61,27 @@ body {
   border: 1px solid #ccc;
   border-radius: 8px;
   font-size: 1rem;
+}
+
+a.card {
+  color: inherit;
+  text-decoration: none;
+}
+
+.detail {
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.back {
+  text-decoration: none;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1vh 2vw;
+  color: black;
+  transition: 0.2s ease;
+}
+
+.back:hover {
+  border: 1px solid red;
 }
